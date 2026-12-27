@@ -25,5 +25,5 @@ Repository for the Android mobile application of the Hev ecosystem.
 
 ## Versioning & Branching
 - Branching workflow: `main` (development & unit tests) -> `beta` (QA / device testing) -> `release` (independent release candidate testing) -> production.
-- Release tag format: `ACN.0X.Y.00Z` (where `0X` = major, `Y` = maintenance/minor, `00Z` = weekly build increment).
+- Release tag format: `ALZ.0X.Y.00Z` (where `0X` = major, `Y` = maintenance/minor, `00Z` = weekly build increment).
 
