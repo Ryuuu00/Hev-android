@@ -8,8 +8,8 @@ Repository for the Android mobile application of the Hev ecosystem.
 
 ## Key Specifications & Standards
 - Refer to `Hev-specs` for specifications:
-  - [business-logic-v1.0.md](file:///c:/Users/leeze/OneDrive/Desktop/Hev-ecosystem/Hev-specs/business-logic-v1.0.md) for feature requirements and user permissions.
-  - [git-guidelines.md](file:///c:/Users/leeze/OneDrive/Desktop/Hev-ecosystem/Hev-specs/git-guidelines.md) for commit and versioning standards.
+  - [business-logic-v1.0.md](file:///c:/Users/leeze/OneDrive/Desktop/Hev-ecosystem/Hev-specs/analysis/business-logic-v1.0.md) for feature requirements and user permissions.
+  - [git-guidelines.md](file:///c:/Users/leeze/OneDrive/Desktop/Hev-ecosystem/Hev-specs/development/git-guidelines.md) for commit and versioning standards.
 - Architecture & Best Practices:
   - Modern Android development (Kotlin, Jetpack Compose / Jetpack Architecture Components).
   - Secure local storage, privacy compliance, and proper session handling.
